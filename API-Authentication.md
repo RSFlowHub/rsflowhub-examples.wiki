@@ -30,7 +30,7 @@ Example using cURL:
 
     curl -X POST "https://rsflowhub.com/api/v1/ai/chat" \
       -H "Content-Type: application/json" \
-      -H "X-API-Key: YOUR_API_KEY" \
+      -H "Authorization: YOUR_API_KEY" \
       -d '{
         "message": "Hello from RSFlowHub"
       }'
@@ -65,7 +65,7 @@ Your application can then read the API key from the environment instead of stori
 
 If your request is rejected because of authentication, check:
 
-- The `X-API-Key` header is present.
+- The `Authorization` header is present.
 - The API key is correct.
 - The API key has not been revoked.
 - There are no extra spaces or characters in the key.
@@ -79,7 +79,7 @@ Check your API key and authentication header before retrying the request.
 
 ## Example Header
 
-    X-API-Key: rfh_live_your_api_key
+    Authorization: rfh_live_your_api_key
 
 Never publish a real API key in documentation or source code.
 
