@@ -6,11 +6,11 @@ Your API key is required when making requests to RSFlowHub APIs.
 
 ## API Key Header
 
-Send your API key using the `X-API-Key` HTTP header.
+Send your RSFlowHub API key using the `Authorization` header.
 
-Example:
+    Authorization: Bearer YOUR_API_KEY
 
-    X-API-Key: YOUR_API_KEY
+Replace `YOUR_API_KEY` with your actual RSFlowHub API key.
 
 ## Get Your API Key
 
